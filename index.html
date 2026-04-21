@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Banking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Banking Dashboard</h1>
+    <button onclick="toggleTheme()">Switch Theme</button>
+</header>
+
+<div class="container">
+
+```
+<!-- Registration Form -->
+<section>
+    <h2>Student Registration</h2>
+    <form id="form">
+        <input type="text" placeholder="Name" required minlength="3">
+        <input type="email" placeholder="Email" required>
+        <input type="number" placeholder="Age" required min="18">
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+<!-- Banking System -->
+<section>
+    <h2>Bank Account</h2>
+    <p>Balance: ₹<span id="balance">0</span></p>
+    <input type="number" id="amount" placeholder="Enter amount">
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+</section>
+
+<!-- Dashboard -->
+<section class="dashboard">
+    <div>Users</div>
+    <div>Transactions</div>
+    <div>Reports</div>
+    <div>Settings</div>
+</section>
+```
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
